@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "sa-001",
+      "name": "Super Admin",
+      "email": "superadmin@example.com",
+      "password": "superadmin123",
+      "role": "superadmin"
+    }
+  ],
+  "dashboard": {
+    "totalTasks": 450,
+    "completedTasks": 320,
+    "pendingTasks": 130,
+    "admins": [
+      {
+        "id": "admin-hr-001",
+        "name": "Sarah Johnson",
+        "domain": "HR",
+        "email": "hr.admin@example.com",
+        "totalTasks": 85,
+        "completedTasks": 65,
+        "pendingTasks": 20,
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100"
+      },
+      {
+        "id": "admin-acc-001",
+        "name": "Michael Chen",
+        "domain": "Accounting",
+        "email": "accounts.admin@example.com",
+        "totalTasks": 95,
+        "completedTasks": 75,
+        "pendingTasks": 20,
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100"
+      },
+      {
+        "id": "admin-it-001",
+        "name": "David Martinez",
+        "domain": "IT",
+        "email": "it.admin@example.com",
+        "totalTasks": 110,
+        "completedTasks": 80,
+        "pendingTasks": 30,
+        "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100"
+      },
+      {
+        "id": "admin-fin-001",
+        "name": "Emily Watson",
+        "domain": "Finance",
+        "email": "finance.admin@example.com",
+        "totalTasks": 90,
+        "completedTasks": 65,
+        "pendingTasks": 25,
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100"
+      },
+      {
+        "id": "admin-mark-001",
+        "name": "Jessica Brown",
+        "domain": "Marketing",
+        "email": "marketing.admin@example.com",
+        "totalTasks": 70,
+        "completedTasks": 55,
+        "pendingTasks": 15,
+        "avatar": "https://images.unsplash.com/photo-1517841905240-1627a9fcc3f0?auto=format&fit=crop&q=80&w=100"
+      }
+    ]
+  }
+}

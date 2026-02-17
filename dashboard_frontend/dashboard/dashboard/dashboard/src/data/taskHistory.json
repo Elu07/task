@@ -1,0 +1,204 @@
+{
+  "tasks": [
+    {
+      "taskId": "task-001",
+      "title": "Process Leave Request",
+      "description": "Review and approve pending leave applications",
+      "domain": "HR",
+      "assignedTo": "Sarah Johnson",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-08"
+    },
+    {
+      "taskId": "task-002",
+      "title": "Employee Onboarding",
+      "description": "Complete new employee orientation process",
+      "domain": "HR",
+      "assignedTo": "Sarah Johnson",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-07"
+    },
+    {
+      "taskId": "task-003",
+      "title": "Performance Review Documentation",
+      "description": "Compile and file Q1 performance review documents",
+      "domain": "HR",
+      "assignedTo": "Sarah Johnson",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-06"
+    },
+    {
+      "taskId": "task-004",
+      "title": "HR Policy Update",
+      "description": "Update HR handbook with new policies",
+      "domain": "HR",
+      "assignedTo": "Sarah Johnson",
+      "priority": "Low",
+      "status": "Completed",
+      "completedDate": "2024-02-05"
+    },
+    {
+      "taskId": "task-005",
+      "title": "Payroll Processing",
+      "description": "Review and process monthly payroll",
+      "domain": "Accounts",
+      "assignedTo": "Michael Chen",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-08"
+    },
+    {
+      "taskId": "task-006",
+      "title": "Vendor Invoice Reconciliation",
+      "description": "Reconcile vendor invoices with POs",
+      "domain": "Accounts",
+      "assignedTo": "Michael Chen",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-07"
+    },
+    {
+      "taskId": "task-007",
+      "title": "Budget Variance Analysis",
+      "description": "Analyze budget variances for February",
+      "domain": "Accounts",
+      "assignedTo": "Michael Chen",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-06"
+    },
+    {
+      "taskId": "task-008",
+      "title": "Bank Reconciliation",
+      "description": "Complete monthly bank account reconciliation",
+      "domain": "Accounts",
+      "assignedTo": "Michael Chen",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-04"
+    },
+    {
+      "taskId": "task-009",
+      "title": "Network Infrastructure Upgrade",
+      "description": "Deploy new network switches and routers",
+      "domain": "IT",
+      "assignedTo": "David Martinez",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-08"
+    },
+    {
+      "taskId": "task-010",
+      "title": "Server Maintenance",
+      "description": "Perform scheduled server maintenance and updates",
+      "domain": "IT",
+      "assignedTo": "David Martinez",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-07"
+    },
+    {
+      "taskId": "task-011",
+      "title": "Security Audit",
+      "description": "Conduct comprehensive security audit",
+      "domain": "IT",
+      "assignedTo": "David Martinez",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-05"
+    },
+    {
+      "taskId": "task-012",
+      "title": "Database Backup Verification",
+      "description": "Verify all database backups completed successfully",
+      "domain": "IT",
+      "assignedTo": "David Martinez",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-03"
+    },
+    {
+      "taskId": "task-013",
+      "title": "Q1 Financial Planning",
+      "description": "Develop quarterly financial projections",
+      "domain": "Finance",
+      "assignedTo": "Emily Watson",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-08"
+    },
+    {
+      "taskId": "task-014",
+      "title": "Treasury Management",
+      "description": "Manage cash flow and treasury operations",
+      "domain": "Finance",
+      "assignedTo": "Emily Watson",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-07"
+    },
+    {
+      "taskId": "task-015",
+      "title": "Investor Report Compilation",
+      "description": "Prepare monthly investor reports",
+      "domain": "Finance",
+      "assignedTo": "Emily Watson",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-06"
+    },
+    {
+      "taskId": "task-016",
+      "title": "Tax Compliance Review",
+      "description": "Review tax compliance requirements",
+      "domain": "Finance",
+      "assignedTo": "Emily Watson",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-02"
+    },
+    {
+      "taskId": "task-017",
+      "title": "Campaign Launch Strategy",
+      "description": "Develop strategy for Q1 marketing campaign",
+      "domain": "Marketing",
+      "assignedTo": "Jessica Brown",
+      "priority": "High",
+      "status": "Completed",
+      "completedDate": "2024-02-08"
+    },
+    {
+      "taskId": "task-018",
+      "title": "Social Media Content Planning",
+      "description": "Plan and schedule social media content",
+      "domain": "Marketing",
+      "assignedTo": "Jessica Brown",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-07"
+    },
+    {
+      "taskId": "task-019",
+      "title": "Email Marketing Campaign",
+      "description": "Execute email marketing campaign for new products",
+      "domain": "Marketing",
+      "assignedTo": "Jessica Brown",
+      "priority": "Medium",
+      "status": "Completed",
+      "completedDate": "2024-02-06"
+    },
+    {
+      "taskId": "task-020",
+      "title": "Market Research Analysis",
+      "description": "Analyze competitor market positioning",
+      "domain": "Marketing",
+      "assignedTo": "Jessica Brown",
+      "priority": "Low",
+      "status": "Completed",
+      "completedDate": "2024-02-01"
+    }
+  ]
+}

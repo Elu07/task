@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "id": "worker-001",
+      "name": "Alice Thompson",
+      "email": "alice.thompson@example.com",
+      "password": "worker123",
+      "role": "worker",
+      "domain": "HR"
+    },
+    {
+      "id": "worker-002",
+      "name": "Bob Wilson",
+      "email": "bob.wilson@example.com",
+      "password": "worker123",
+      "role": "worker",
+      "domain": "HR"
+    },
+    {
+      "id": "worker-003",
+      "name": "Carol Davis",
+      "email": "carol.davis@example.com",
+      "password": "worker123",
+      "role": "worker",
+      "domain": "Accounting"
+    },
+    {
+      "id": "worker-004",
+      "name": "Edward Harris",
+      "email": "edward.harris@example.com",
+      "password": "worker123",
+      "role": "worker",
+      "domain": "IT"
+    }
+  ],
+  "dashboards": {
+    "alice.thompson@example.com": {
+      "totalTasks": 15,
+      "completedTasks": 10,
+      "pendingTasks": 5,
+      "tasks": [
+        {
+          "id": "task-001",
+          "title": "Process Leave Request",
+          "deadline": "2024-02-10",
+          "status": "completed",
+          "priority": "medium"
+        },
+        {
+          "id": "task-002",
+          "title": "Employee Onboarding",
+          "deadline": "2024-02-15",
+          "status": "in-progress",
+          "priority": "high"
+        },
+        {
+          "id": "task-003",
+          "title": "Salary Review",
+          "deadline": "2024-02-20",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "task-011",
+          "title": "Complete Training Module",
+          "deadline": "2024-02-12",
+          "status": "in-progress",
+          "priority": "medium"
+        },
+        {
+          "id": "task-012",
+          "title": "Submit Report",
+          "deadline": "2024-02-22",
+          "status": "pending",
+          "priority": "low"
+        }
+      ]
+    },
+    "bob.wilson@example.com": {
+      "totalTasks": 12,
+      "completedTasks": 8,
+      "pendingTasks": 4,
+      "tasks": [
+        {
+          "id": "task-004",
+          "title": "Team Building Event",
+          "deadline": "2024-02-08",
+          "status": "completed",
+          "priority": "low"
+        },
+        {
+          "id": "task-005",
+          "title": "Policy Documentation",
+          "deadline": "2024-02-18",
+          "status": "in-progress",
+          "priority": "medium"
+        },
+        {
+          "id": "task-013",
+          "title": "Update Portfolio",
+          "deadline": "2024-02-25",
+          "status": "pending",
+          "priority": "low"
+        }
+      ]
+    },
+    "carol.davis@example.com": {
+      "totalTasks": 18,
+      "completedTasks": 14,
+      "pendingTasks": 4,
+      "tasks": [
+        {
+          "id": "task-006",
+          "title": "Reconcile Accounts",
+          "deadline": "2024-02-05",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "task-007",
+          "title": "Invoice Processing",
+          "deadline": "2024-02-12",
+          "status": "in-progress",
+          "priority": "high"
+        },
+        {
+          "id": "task-014",
+          "title": "Budget Analysis",
+          "deadline": "2024-02-28",
+          "status": "pending",
+          "priority": "medium"
+        }
+      ]
+    },
+    "edward.harris@example.com": {
+      "totalTasks": 20,
+      "completedTasks": 15,
+      "pendingTasks": 5,
+      "tasks": [
+        {
+          "id": "task-008",
+          "title": "Server Maintenance",
+          "deadline": "2024-02-03",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "task-009",
+          "title": "Security Update",
+          "deadline": "2024-02-14",
+          "status": "in-progress",
+          "priority": "high"
+        },
+        {
+          "id": "task-010",
+          "title": "Database Backup",
+          "deadline": "2024-02-16",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "task-015",
+          "title": "Implement Feature",
+          "deadline": "2024-02-26",
+          "status": "pending",
+          "priority": "medium"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "project": "Dashboard Chat System with MongoDB",
+  "version": "1.0.0",
+  
+  "mongodb": {
+    "instructions": [
+      "1. Go to https://www.mongodb.com/cloud/atlas",
+      "2. Create free account and login",
+      "3. Click 'Create' → Select M0 (Free tier)",
+      "4. Choose region (us-east-1 recommended)",
+      "5. Wait for cluster to be created (green checkmark)",
+      "6. Go to 'Database Access' → Add New User",
+      "7. Username: chatadmin, Password: YourStrongPassword",
+      "8. Grant role: 'Atlas User'",
+      "9. Go to 'Network Access' → Add IP Address",
+      "10. Select 'Allow Access from Anywhere' (0.0.0.0/0)",
+      "11. Click 'Connect' → Copy connection string"
+    ],
+    "connectionStringFormat": "mongodb+srv://chatadmin:PASSWORD@cluster0.xxxxx.mongodb.net/chat_db?retryWrites=true&w=majority",
+    "replacements": {
+      "chatadmin": "Your database username",
+      "PASSWORD": "Your database password",
+      "cluster0.xxxxx": "Your cluster name from connection string"
+    }
+  },
+
+  "backend": {
+    "folder": "dashboard_backend",
+    "setup": [
+      "1. Open dashboard_backend/.env file",
+      "2. Replace MONGODB_URI with your connection string",
+      "3. Keep PORT=4000 and NODE_ENV=development",
+      "4. Run: npm install",
+      "5. Run: npm run dev",
+      "6. Verify output shows 'MongoDB Connected' ✅"
+    ],
+    "port": 4000,
+    "apiBase": "http://localhost:4000/api",
+    "files": {
+      "server.js": "Main Express server",
+      "db.js": "MongoDB connection",
+      "package.json": "Dependencies",
+      ".env": "Configuration (UPDATE THIS)",
+      ".gitignore": "Hide sensitive files",
+      "models/Conversation.js": "Database schema",
+      "routes/chat.js": "API endpoints"
+    },
+    "npm_scripts": {
+      "start": "node server.js",
+      "dev": "nodemon server.js"
+    }
+  },
+
+  "frontend": {
+    "folder": "dashboard_frontend/dashboard/dashboard/dashboard",
+    "setup": [
+      "1. Run: npm install",
+      "2. Backend useChat hook already updated",
+      "3. Run: npm run dev",
+      "4. Opens at http://localhost:5173"
+    ],
+    "testLogin": {
+      "role": "worker",
+      "email": "alice.thompson@example.com",
+      "password": "worker123"
+    },
+    "files_updated": {
+      "src/hooks/useChat.js": "Now connects to MongoDB backend",
+      "src/data/worker.json": "Added domain field to each worker"
+    }
+  },
+
+  "api_endpoints": [
+    {
+      "method": "GET",
+      "endpoint": "/api/conversations",
+      "description": "Get all conversations",
+      "response": "Array of conversation objects"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/conversations/:key",
+      "description": "Get specific conversation",
+      "params": "key = 'user1__user2'"
+    },
+    {
+      "method": "POST",
+      "endpoint": "/api/conversations/message",
+      "description": "Send new message",
+      "body": {
+        "senderId": "string",
+        "receiverId": "string",
+        "content": "string"
+      }
+    },
+    {
+      "method": "PUT",
+      "endpoint": "/api/conversations/:key/read",
+      "description": "Mark messages as read",
+      "body": { "userId": "string" }
+    },
+    {
+      "method": "DELETE",
+      "endpoint": "/api/conversations/:key",
+      "description": "Delete conversation",
+      "params": "key = 'user1__user2'"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/health",
+      "description": "Check server status"
+    }
+  ],
+
+  "domain_permissions": {
+    "hr_domain": {
+      "admin": "Sarah Johnson (admin-hr-001)",
+      "workers": ["Alice Thompson (worker-001)", "Bob Wilson (worker-002)"]
+    },
+    "accounts_domain": {
+      "admin": "Michael Chen (admin-acc-001)",
+      "workers": ["Carol Davis (worker-003)"]
+    },
+    "it_domain": {
+      "admin": "David Martinez (admin-it-001)",
+      "workers": ["Edward Harris (worker-004)"]
+    }
+  },
+
+  "database_schema": {
+    "collection": "conversations",
+    "fields": {
+      "_id": "ObjectId (auto-generated)",
+      "key": "String - Unique conversation ID (user1__user2)",
+      "participants": "Array - User IDs in conversation",
+      "messages": {
+        "id": "Unique message ID",
+        "senderId": "Who sent the message",
+        "content": "Message text",
+        "timestamp": "Creation time",
+        "read": "Read status"
+      },
+      "createdAt": "Conversation creation time",
+      "updatedAt": "Last activity time"
+    }
+  },
+
+  "features": {
+    "persistent_storage": "Messages saved to MongoDB",
+    "multi_device": "Same user can login from any device",
+    "domain_filtering": "Workers restricted to their domain admin",
+    "offline_mode": "Uses localStorage if MongoDB unavailable",
+    "read_receipts": "Track which messages are read",
+    "error_handling": "Graceful fallback on connection errors"
+  },
+
+  "troubleshooting": {
+    "mongodb_connection_failed": [
+      "✓ Check MongoDB Atlas cluster is running (green)",
+      "✓ Verify credentials in .env file",
+      "✓ Check network whitelist includes your IP",
+      "✓ Verify database name is 'chat_db' in URI"
+    ],
+    "port_4000_in_use": [
+      "✓ Change PORT in .env to 3000 or 5000",
+      "✓ OR kill process: Get-Process -Id (Get-NetTCPConnection -LocalPort 4000).OwningProcess | Stop-Process"
+    ],
+    "cors_error": [
+      "✓ Verify app.use(cors()) is in server.js",
+      "✓ Check API_BASE in frontend is http://localhost:4000/api"
+    ],
+    "messages_not_saving": [
+      "✓ Check browser console for errors (F12)",
+      "✓ Check backend terminal for MongoDB errors",
+      "✓ Verify .env has correct connection string"
+    ]
+  }
+}
