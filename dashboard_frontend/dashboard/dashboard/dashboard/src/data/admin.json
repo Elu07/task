@@ -1,0 +1,307 @@
+{
+  "users": [
+    {
+      "id": "admin-hr-001",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "domain": "HR"
+    },
+    {
+      "id": "admin-acc-001",
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "domain": "Accounting"
+    },
+    {
+      "id": "admin-it-001",
+      "name": "David Martinez",
+      "email": "david.martinez@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "domain": "IT"
+    }
+  ],
+  "dashboards": {
+    "HR": {
+      "totalTasks": 85,
+      "completedTasks": 65,
+      "pendingTasks": 20,
+      "highPriorityTasks": 12,
+      "domain": "HR",
+      "workers": [
+        {
+          "id": "worker-001",
+          "name": "Alice Thompson",
+          "email": "alice.thompson@example.com",
+          "taskCount": 15,
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100",
+          "tasks": [
+            {
+              "id": "task-001",
+              "title": "Process Leave Request",
+              "status": "completed",
+              "priority": "medium",
+              "deadline": "2024-02-10"
+            },
+            {
+              "id": "task-002",
+              "title": "Employee Onboarding",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-15"
+            },
+            {
+              "id": "task-003",
+              "title": "Salary Review",
+              "status": "pending",
+              "priority": "high",
+              "deadline": "2024-02-20"
+            }
+          ]
+        },
+        {
+          "id": "worker-002",
+          "name": "Bob Wilson",
+          "email": "bob.wilson@example.com",
+          "taskCount": 12,
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100",
+          "tasks": [
+            {
+              "id": "task-004",
+              "title": "Team Building Event",
+              "status": "completed",
+              "priority": "low",
+              "deadline": "2024-02-08"
+            },
+            {
+              "id": "task-005",
+              "title": "Policy Documentation",
+              "status": "in-progress",
+              "priority": "medium",
+              "deadline": "2024-02-18"
+            }
+          ]
+        }
+      ]
+    },
+    "Accounts": {
+      "totalTasks": 95,
+      "completedTasks": 75,
+      "pendingTasks": 20,
+      "highPriorityTasks": 14,
+      "domain": "Accounts",
+      "workers": [
+        {
+          "id": "worker-001",
+          "name": "Alice Thompson",
+          "email": "alice.thompson@example.com",
+          "taskCount": 15,
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100",
+          "department": "HR",
+          "tasks": [
+            {
+              "id": "task-001",
+              "title": "Process Leave Request",
+              "status": "completed",
+              "priority": "medium",
+              "deadline": "2024-02-10"
+            },
+            {
+              "id": "task-002",
+              "title": "Employee Onboarding",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-15"
+            }
+          ]
+        },
+        {
+          "id": "worker-002",
+          "name": "Bob Wilson",
+          "email": "bob.wilson@example.com",
+          "taskCount": 12,
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100",
+          "department": "HR",
+          "tasks": [
+            {
+              "id": "task-1",
+          "name": "Alice Thompson",
+          "email": "alice.thompson@example.com",
+          "taskCount": 15,
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100",
+          "department": "HR",
+          "tasks": [
+            {
+              "id": "task-001",
+              "title": "Process Leave Request",
+              "status": "completed",
+              "priority": "medium",
+              "deadline": "2024-02-10"
+            },
+            {
+              "id": "task-002",
+              "title": "Employee Onboarding",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-15"
+            }
+          ]
+        },
+        {
+          "id": "worker-002",
+          "name": "Bob Wilson",
+          "email": "bob.wilson@example.com",
+          "taskCount": 12,
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100",
+          "department": "HR",
+          "tasks": [
+            {
+              "id": "task-004",
+              "title": "Team Building Event",
+              "status": "completed",
+              "priority": "low",
+              "deadline": "2024-02-08"
+            },
+            {
+              "id": "task-005",
+              "title": "Policy Documentation",
+              "status": "in-progress",
+              "priority": "medium",
+              "deadline": "2024-02-18"
+            }
+          ]
+        },
+        {
+          "id": "worker-003",
+          "name": "Carol Davis",
+          "email": "carol.davis@example.com",
+          "taskCount": 18,
+          "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100",
+          "department": "Accounts",
+          "tasks": [
+            {
+              "id": "task-006",
+              "title": "Reconcile Accounts",
+              "status": "completed",
+              "priority": "high",
+              "deadline": "2024-02-05"
+            },
+            {
+              "id": "task-007",
+              "title": "Invoice Processing",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-12"
+            }
+          ]
+        },
+        {
+          "id": "worker-00004",
+              "title": "Team Building Event",
+              "status": "completed",
+              "priority": "low",
+              "deadline": "2024-02-08"
+            },
+            {
+              "id": "task-005",
+              "title": "Policy Documentation",
+              "status": "in-progress",
+              "priority": "medium",
+              "deadline": "2024-02-18"
+            }
+          ]
+        },
+        {
+          "id": "worker-003",
+          "name": "Carol Davis",
+          "email": "carol.davis@example.com",
+          "taskCount": 18,
+          "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100",
+          "tasks": [
+            {
+              "id": "task-006",
+              "title": "Reconcile Accounts",
+              "status": "completed",
+              "priority": "high",
+              "deadline": "2024-02-05"
+            },
+            {
+              "id": "task-007",
+              "title": "Invoice Processing",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-12"
+            }
+          ]
+        },
+        {
+          "id": "worker-004",
+          "name": "Edward Harris",
+          "email": "edward.harris@example.com",
+          "taskCount": 20,
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100",
+          "department": "IT",
+          "tasks": [
+            {
+              "id": "task-008",
+              "title": "Server Maintenance",
+              "status": "completed",
+              "priority": "high",
+              "deadline": "2024-02-03"
+            },
+            {
+              "id": "task-009",
+              "title": "Security Update",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-14"
+            }
+          ]
+        }
+      ]
+    },
+    "IT": {
+      "totalTasks": 110,
+      "completedTasks": 80,
+      "pendingTasks": 30,
+      "highPriorityTasks": 18,
+      "domain": "IT",
+      "workers": [
+        {
+          "id": "worker-004",
+          "name": "Edward Harris",
+          "email": "edward.harris@example.com",
+          "taskCount": 20,
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100",
+          "tasks": [
+            {
+              "id": "task-008",
+              "title": "Server Maintenance",
+              "status": "completed",
+              "priority": "high",
+              "deadline": "2024-02-03"
+            },
+            {
+              "id": "task-009",
+              "title": "Security Update",
+              "status": "in-progress",
+              "priority": "high",
+              "deadline": "2024-02-14"
+            },
+            {
+              "id": "task-010",
+              "title": "Database Backup",
+              "status": "pending",
+              "priority": "high",
+              "deadline": "2024-02-16"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
